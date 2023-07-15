@@ -1,4 +1,4 @@
 db.sqlite3
 __pycache__
-.vscode
-.env
+config.bat
+node_modules
