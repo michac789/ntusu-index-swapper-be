@@ -1,5 +1,5 @@
 db.sqlite3
 __pycache__
-.vscode
-.env
 *.log
+config.bat
+node_modules
